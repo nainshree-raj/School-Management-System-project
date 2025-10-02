@@ -1,0 +1,17 @@
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Utilities\bin\Debug\net8.0\SchoolProject.Utilities.deps.json
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Utilities\bin\Debug\net8.0\SchoolProject.Utilities.dll
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Utilities\bin\Debug\net8.0\SchoolProject.Utilities.pdb
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Utilities\obj\Debug\net8.0\SchoolProject.Utilities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Utilities\obj\Debug\net8.0\SchoolProject.Utilities.AssemblyInfoInputs.cache
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Utilities\obj\Debug\net8.0\SchoolProject.Utilities.AssemblyInfo.cs
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Utilities\obj\Debug\net8.0\SchoolProject.Utilities.csproj.CoreCompileInputs.cache
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Utilities\obj\Debug\net8.0\SchoolProject.Utilities.dll
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Utilities\obj\Debug\net8.0\refint\SchoolProject.Utilities.dll
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Utilities\obj\Debug\net8.0\SchoolProject.Utilities.pdb
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Utilities\obj\Debug\net8.0\ref\SchoolProject.Utilities.dll
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Utilities\obj\Debug\net8.0\SchoolProject.Utilities.csproj.AssemblyReference.cache
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Utilities\bin\Debug\net8.0\SchoolProject.Models.dll
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Utilities\bin\Debug\net8.0\SchoolProject.Repositories.dll
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Utilities\bin\Debug\net8.0\SchoolProject.Models.pdb
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Utilities\bin\Debug\net8.0\SchoolProject.Repositories.pdb
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Utilities\obj\Debug\net8.0\SchoolPr.C8510D6F.Up2Date

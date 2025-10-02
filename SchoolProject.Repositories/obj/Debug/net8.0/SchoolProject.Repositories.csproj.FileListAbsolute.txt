@@ -1,0 +1,15 @@
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Repositories\obj\Debug\net8.0\SchoolProject.Repositories.csproj.AssemblyReference.cache
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Repositories\obj\Debug\net8.0\SchoolProject.Repositories.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Repositories\obj\Debug\net8.0\SchoolProject.Repositories.AssemblyInfoInputs.cache
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Repositories\obj\Debug\net8.0\SchoolProject.Repositories.AssemblyInfo.cs
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Repositories\obj\Debug\net8.0\SchoolProject.Repositories.csproj.CoreCompileInputs.cache
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Repositories\bin\Debug\net8.0\SchoolProject.Repositories.deps.json
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Repositories\bin\Debug\net8.0\SchoolProject.Repositories.dll
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Repositories\bin\Debug\net8.0\SchoolProject.Repositories.pdb
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Repositories\bin\Debug\net8.0\SchoolProject.Models.dll
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Repositories\bin\Debug\net8.0\SchoolProject.Models.pdb
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Repositories\obj\Debug\net8.0\SchoolPr.2270AA07.Up2Date
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Repositories\obj\Debug\net8.0\SchoolProject.Repositories.dll
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Repositories\obj\Debug\net8.0\refint\SchoolProject.Repositories.dll
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Repositories\obj\Debug\net8.0\SchoolProject.Repositories.pdb
+C:\Users\rajna\source\repos\SchoolProject.Web\SchoolProject.Repositories\obj\Debug\net8.0\ref\SchoolProject.Repositories.dll
